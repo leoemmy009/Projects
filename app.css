@@ -1,0 +1,138 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --COLOR : white;
+    --FONT-FAMILY: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --container-width: 35%;
+    --container-height: 15rem;
+    --inner-width: 40%;
+    --inner-height: 80%;
+    --inner-margin: 1rem;
+    --inner-margin-left: 2rem;
+}
+
+body {
+    background-color: black;
+    font-family: var(--FONT-FAMILY);
+    padding: 1rem;
+}
+
+.container {
+    background-color: rgb(22, 14, 73);
+    border: 2px solid white;
+    border-radius: 9px;
+    width: var(--container-width);
+    max-width: 90%;
+    height: var(--container-height);
+    margin: 0 auto;
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.inner-container1,
+.inner-container2 {
+    width: var(--inner-width);
+    height: var(--inner-height);
+    margin: var(--inner-margin);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner-container1 {
+    margin-left: var(--inner-margin-left);
+}
+
+h1 {
+    text-align: center;
+    margin-top: 5px;
+    color: white;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+}
+
+div  {
+    background-color: black;
+    border-radius: 5px;
+    width: 60%;
+    height: 50%;
+    margin: 0 auto;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 80px;
+    min-height: 60px;
+}
+
+article {
+    width: 70%;
+    height: 20%;
+    margin: 0 auto;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-around;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+}
+
+button {
+    border: 1px solid rgba(255, 255, 255, 0.89);
+    border-radius: 5px;
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    background-color: transparent;
+    color: white;
+    font-size: clamp(0.7rem, 2vw, 0.9rem);
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+b {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    padding: 0.5rem;
+    width: 100%;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #ff0000;
+    background-color: #000000;
+    border: 2px solid white;
+    border-radius: 3px;
+    line-height: 1;
+    min-width: 80px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    :root {
+        --container-width: 85%;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --container-width: 95%;
+    }
+}
+
